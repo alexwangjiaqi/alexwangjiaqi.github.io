@@ -13,7 +13,7 @@ In 2025 I did a research internship in the Artificial Intelligence Group at the 
 
 I'm interested in **concept-based models**, a class of explainable AI models that make predictions in two stages: first by predicting **human-understandable concepts**, and then by using these concepts to predict the final label. This allows human users not only to understand the model's reasoning but also to make **direct interventions**. By correcting the model's concept mispredictions, a user can directly steer the model towards a correct final decision.
 
-My research aimed to improve both the usability and interpretability of concept-based models, by designing novel model architectures and, critically, by building an interactive tool with an easy-to-use interface. It focused on two areas:
+We aimed to improve both the usability and interpretability of concept-based models, by designing novel model architectures and, critically, by building an interactive tool with an easy-to-use interface. Our work focused on two areas:
 
 - **Mask-CBM**, a novel architecture that first generates a visual mask for each concept, localising it to a specific region of the image. These masked regions are then used to predict the concepts and the final label. This enables location-based interventions, and lets us inspect whether the model's predictions are faithful.
 - **CONIX** (Concept Intervention Explorer), an interactive interface for inspecting a model's concept predictions, ranking them by SHAP value, and intervening on them to see how the final prediction changes.
