@@ -1,5 +1,5 @@
 ---
-title: Concept-Based Interpretable ML
+title: Concept-Based Machine Learning Interpretability
 slug: cambridge-interp-research
 date: 2026-03-13
 draft: false
