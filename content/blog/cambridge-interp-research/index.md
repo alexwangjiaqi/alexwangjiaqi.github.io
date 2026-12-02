@@ -6,6 +6,7 @@ draft: false
 subtitle: Teaching concept-based models to reason spatially, and making them more interactive
 tags:
   - Machine Learning
+  - Projects
 ---
 
 In 2025 I did a research internship in the Artificial Intelligence Group at the University of Cambridge's Department of Computer Science and Technology, supervised by [Prof. Mateja Jamnik](https://www.cl.cam.ac.uk/~mj201/) and [Dr Mateo Espinosa Zarlenga](https://mateoespinosa.github.io/), and collaborating with Eve Sherratt-Cross.
