@@ -9,7 +9,7 @@ tags:
   - Projects
 ---
 
-In 2025 I did a research internship in the Artificial Intelligence Group at the University of Cambridge's Department of Computer Science and Technology, supervised by [Prof. Mateja Jamnik](https://www.cl.cam.ac.uk/~mj201/) and [Dr Mateo Espinosa Zarlenga](https://mateoespinosa.github.io/), and collaborating with Eve Sherratt-Cross.
+In 2025 I researched interpretable machine learning methods in the Artificial Intelligence Group at Cambridge University, supervised by [Prof. Mateja Jamnik](https://www.cl.cam.ac.uk/~mj201/) and [Dr Mateo Espinosa Zarlenga](https://mateoespinosa.github.io/), and collaborating with Eve Sherratt-Cross.
 
 I'm interested in **concept-based models**, a class of explainable AI models that make predictions in two stages: first by predicting **human-understandable concepts**, and then by using these concepts to predict the final label. This allows human users not only to understand the model's reasoning but also to make **direct interventions**. By correcting the model's concept mispredictions, a user can directly steer the model towards a correct final decision.
 
