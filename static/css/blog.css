@@ -882,3 +882,16 @@ hr {
     right: auto;
   }
 }
+
+/* Embedded PDF (slides) inside an article: 4:3 frame */
+.pdf-embed {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  margin: 1.5rem 0;
+  border: 1px solid #ddd;
+}
+.pdf-embed object {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
