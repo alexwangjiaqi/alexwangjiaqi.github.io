@@ -18,7 +18,7 @@ My research aimed to improve both the usability and interpretability of concept-
 - **Mask-CBM**, a novel architecture that first generates a visual mask for each concept, localising it to a specific region of the image. These masked regions are then used to predict the concepts and the final label. This enables location-based interventions, and lets us inspect whether the model's predictions are faithful.
 - **CONIX** (Concept Intervention Explorer), an interactive interface for inspecting a model's concept predictions, ranking them by SHAP value, and intervening on them to see how the final prediction changes.
 
-The slides below are from a talk I gave on the project on 13 March 2026.
+The slides below are from a talk I gave on the project.
 
 <div class="pdf-embed">
   <object data="slides.pdf?v=4#view=FitH&navpanes=0&pagemode=none" type="application/pdf" width="100%" height="100%">
